@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Aditya Kulkarni
+# Hi there!
 
 ## 👨‍💻 About Me
 Hi, I'm Aditya Kulkarni, a 2025 graduate in Mathematics and Computing, Integrated Dual Degree (B.Tech + M.Tech) from IIT BHU Varanasi. 
